@@ -6,7 +6,7 @@ Troop 3 has an annual fundraiser to help sustain the troop and support local bus
 
 <div style="text-align: center;">
 
-![Discount Card](/discount-card-2026.jpeg)
+![Discount Card](/2027_Troop3_Discount_Card_SAMPLE.jpg)
 
 </div>
 

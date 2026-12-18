@@ -2,7 +2,7 @@
 title: "Join!"
 ---
 
-If you would like to visit or join Troop 3, please attend one of our meetings. Normally, our troop meetings are held every Tuesday at 7:30pm at Otis Elementary School while Alameda schools are in session.
+If you would like to visit or join Troop 3, please attend one of our meetings. Normally, our troop meetings are held every Tuesday at 7:30pm at Edison Elementary School while Alameda schools are in session.
 
 ## Troop 3 Activites in the Past Couple Years
  - Fun weekly troop meetings with wallball and chess
